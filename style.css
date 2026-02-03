@@ -1,0 +1,153 @@
+* {
+  margin: 0;
+  padding: 0;
+  font-family: sans-serif;
+}
+
+.container {
+  width: 90%;
+  margin: 0 auto;
+}
+
+a {
+  text-decoration: none;
+}
+
+body {
+  background: url("./imag/2026-01-28\ 18.46.12.jpg") no-repeat bottom/cover;
+  min-height: 100vh;
+}
+#header {
+  padding: 20px 0;
+  .header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    h1 {
+      color: white;
+      font-weight: 800;
+    }
+    .head-right {
+      nav {
+        display: flex;
+        align-items: center;
+        gap: 40px;
+        color: transparent;
+        a {
+          color: white;
+          font-weight: 100;
+        }
+      }
+    }
+  }
+}
+
+#hero {
+  .hero {
+    display: flex;
+    align-items: end;
+    justify-content: space-between;
+    .hero-left {
+      display: flex;
+      align-items: start;
+      flex-direction: column;
+      padding: 70px 0;
+      h1 {
+        color: white;
+        font-weight: 700;
+        font-size: 70px;
+      }
+      button {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        padding: 20px 30px;
+        background: transparent;
+        border: none;
+        color: white;
+        margin: 20px 0;
+        .icon {
+          width: 50px;
+          height: 50px;
+          color: white;
+        }
+      }
+      .btn {
+        color: black;
+        background: rgb(0, 238, 255);
+        width: 150px;
+        height: 10px;
+      }
+    }
+    .hero-right {
+      display: flex;
+      align-items: center;
+      gap: 50px;
+      .card {
+        width: 400px;
+        height: 200px;
+        background: rgba(27, 26, 26, 0.464);
+        margin: 200px 0 0 0;
+        h5 {
+          color: white;
+          font-weight: 800;
+          font-size: 30px;
+          padding: 20px 0 0 30px;
+        }
+        p {
+          color: white;
+          padding: 20px 0 0 30px;
+          line-height: 25px;
+        }
+      }
+      .product-line {
+        margin: 0 auto;
+        width: 3px;
+        height: 400px;
+        background: rgba(226, 228, 242, 1);
+        display: flex;
+        justify-content: center;
+        margin: 200px 0 0 0;
+      }
+    }
+  }
+}
+
+#footer {
+  .footer {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-top: 50px;
+    .foot-left {
+      display: flex;
+      gap: 50px;
+      h5 {
+        color: white;
+        font-size: 10px;
+        letter-spacing: 2px;
+        font-weight: 100;
+      }
+    }
+    .foot-right {
+      .prices {
+        display: flex;
+        gap: 100px;
+        .price {
+          h1 {
+            color: white;
+            letter-spacing: 1px;
+            margin-bottom: 5px;
+          }
+          h6 {
+            color: white;
+            font-size: 10px;
+            letter-spacing: 1px;
+            font-weight: 100;
+            letter-spacing: 2px;
+          }
+        }
+      }
+    }
+  }
+}
